@@ -1,0 +1,29 @@
+[
+  {
+    "id": "55cb89be-c760-4281-94cd-d66d51d627b5",
+    "placa": "ABC-1234",
+    "chassi": "9BWZZZ377VT004251",
+    "renavam": "00123456789",
+    "modelo": "Gol",
+    "marca": "Volkswagen",
+    "ano": 2023
+  },
+  {
+    "id": "e4eddf69-c064-475a-8464-25a4f35748ff",
+    "placa": "ABC-1234",
+    "chassi": "9BWZZZ377VT004251",
+    "renavam": "00123456789",
+    "modelo": "Polo",
+    "marca": "Volkswagen",
+    "ano": 2024
+  },
+  {
+    "id": "6adca538-bfd1-49dd-9c98-3c87cfbff6a0",
+    "placa": "ABC-1234",
+    "chassi": "9BWZZZ377VT004251",
+    "renavam": "00123456789",
+    "modelo": "Gol",
+    "marca": "Volkswagen",
+    "ano": 2023
+  }
+]
